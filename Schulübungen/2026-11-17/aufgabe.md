@@ -65,7 +65,7 @@ ragt er hinaus?
 
 ___ M3 liegt mindestens ca. 0,04 mm und höchstens ca. 0,09 mm über M1. Das ganze Intervall liegt innerhalb der Toleranz von ± 0,15 mm_________
 
----
+--- 
 
 ## 3. Der gepaarte Vergleich
 
